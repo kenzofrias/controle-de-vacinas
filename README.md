@@ -106,8 +106,8 @@ Para rodar todos os testes de unidade JUnit 5:
 
 ## 📺 Apresentação e Links de Entrega
 
-* **Link do Vídeo Demonstrativo no YouTube**: `[Adicione aqui o link do vídeo de até 3 minutos]`
-* **Link do Repositório do Projeto**: `https://github.com/kenzofrias/pet-vacinas`
+* **Link do Vídeo Demonstrativo no YouTube**: [clique para assistir ao vídeo](https://youtu.be/9b-L9lnwNmo)
+* **Link do Repositório do Projeto**: [clique para ver o repositório](https://github.com/kenzofrias/pet-vacinas)
 
 ---
 

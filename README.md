@@ -2,7 +2,6 @@
 
 Aplicação para Controle de Vacinas de Animais PET baseada em Console User Interface (CUI) / Terminal User Interface (TUI). Desenvolvido como projeto final da disciplina de Programação Orientada a Objetos (POO).
 
----
 
 ## ⚡ Tecnologias Utilizadas
 
@@ -13,7 +12,6 @@ Aplicação para Controle de Vacinas de Animais PET baseada em Console User Inte
 * **Maven** - Gerenciador de dependências e ferramentas de compilação.
 * **JUnit 5** - Framework de testes para as regras de negócio.
 
----
 
 ## 🚀 Funcionalidades da Aplicação
 
@@ -26,7 +24,7 @@ O sistema atende de forma integral a todos os requisitos solicitados:
 * **Carteira de Vacinação (Histórico)**: Exibição detalhada de todas as vacinações associadas a um animal selecionado em formato tabular.
 * **Persistência de Dados**: Diferencial na avaliação com banco H2 (esforço extra implementado com sucesso).
 
----
+
 
 ## 📁 Estrutura do Projeto
 
@@ -84,14 +82,20 @@ pet-vacinas/
 └── README.md                             # Documentação do projeto.
 ```
 
----
 
-## 🛠️ Como Executar o Projeto
+## 🛠️ Como Executar
 
-Certifique-se de possuir o Java JDK 17 ou superior instalado e configurado no seu ambiente.
+Existem algumas maneiras de executar este projeto. Escolha a que for mais conveniente para você.
 
-### Executando a Aplicação
-Para compilar e iniciar a interface no terminal (CUI):
+### 1. Executando no GitHub Codespaces (Recomendado)
+
+A forma mais simples de rodar a aplicação, sem precisar instalar nada em sua máquina.
+
+1.  Clique no botão **"Code"** no topo desta página.
+2.  Vá para a aba **"Codespaces"** e clique em **"Create codespace on main"**.
+3.  Aguarde o ambiente ser preparado. Um terminal aparecerá na parte inferior do editor.
+4.  No terminal, execute o comando abaixo para iniciar a aplicação:
+
 ```bash
 ./maven_bin/bin/mvn clean compile exec:java -Dexec.mainClass="app.Main"
 ```
@@ -104,12 +108,45 @@ Para rodar todos os testes de unidade JUnit 5:
 
 ---
 
+### 2. Executando localmente (própria máquina)
+
+Se preferir rodar o projeto em sua própria máquina, siga estes passos:
+
+#### Pré-requisitos
+
+- `Git`: Para clonar o repositório
+- `Java JDK 17 ou superior`: Para compilar e executar o código.
+
+#### Passos
+
+1. Faça um Fork do Repositório: Clique no botão **"Fork"** no canto superior direito da página para criar uma cópia do projeto em sua conta do GitHub. 
+
+2. Clone o seu Fork: Copie a **URL** do seu fork e execute o seguinte comando no seu terminal local:
+```bash
+git clone https://github.com/SEU-USUARIO/pet-vacinas.git
+cd pet-vacinas
+```
+> Substitua SEU-USUARIO pelo seu nome de usuário do GitHub.
+
+3. Execute a Aplicação: O projeto inclui um **Maven Wrapper**, então você não precisa instalá-lo. Para compilar e iniciar a interface no terminal (CUI), use o comando:
+
+```bash
+./maven_bin/bin/mvn clean compile exec:java -Dexec.mainClass="app.Main"
+```
+
+### Executando os Testes
+
+Para rodar a suíte de testes de unidade (JUnit 5), utilize o seguinte comando tanto no Codespaces quanto localmente:
+```bash
+./maven_bin/bin/mvn clean test
+```
+
+
 ## 📺 Apresentação e Links de Entrega
 
 * **Link do Vídeo Demonstrativo no YouTube**: [clique para assistir ao vídeo](https://youtu.be/9b-L9lnwNmo)
 * **Link do Repositório do Projeto**: [clique para ver o repositório](https://github.com/kenzofrias/pet-vacinas)
 
----
 
 ## 🤝 Colaboradores
 
